@@ -32,3 +32,7 @@ Phone-based childhood refers to the impact of mobile phones and technology on ch
 ## map 
 
 ![image](https://github.com/Jacobo0312/hg-0-ai-assignment/assets/39041288/bbe7ff9e-e7b6-46f0-a7e0-b9cdb724cff1)
+
+## meeting 
+
+![image](https://github.com/Jacobo0312/hg-0-ai-assignment/assets/39041288/cf81695b-24a2-4a0b-9847-c11826b18eda)
