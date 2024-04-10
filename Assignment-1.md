@@ -3,9 +3,9 @@ Tristan Harris is a former ethics designer at Google who raised concerns about t
 The video narrated how technology negatively influences people in the following aspects:
 
 ## Cognitive
-* #Information overload and dopamine: 
+* Information overload and dopamine: 
 Addiction to short stories on YouTube, "hacking" dopamine.
-* #Lack of reflection: Users make very extreme comments, and social media platforms highlight the most extreme ones.
+* Lack of reflection: Users make very extreme comments, and social media platforms highlight the most extreme ones.
 
 ## Misinformation
 * It is very difficult to distinguish between truth and falsehood, as seen in cases such as fake news, thanks to AI's ability to convincingly display false information.
