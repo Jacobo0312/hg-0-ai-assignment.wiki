@@ -1,4 +1,4 @@
-Para desarrollar un plugin que determine contenido inapropiado para niños basado en vocabulario no apto y apto , se aplico la metodología CRISP-DM de la siguiente manera:
+Para desarrollar el  plugin que determine contenido inapropiado para niños basado en vocabulario no apto y apto , se aplico la metodología CRISP-DM de la siguiente manera:
 
 ## 1. Comprensión del Negocio:
 Definición del objetivo de tu plugin.
