@@ -28,6 +28,9 @@ Implementa el plugin en el entorno deseado, ya sea como un componente independie
 Realiza pruebas exhaustivas para garantizar que el plugin funcione según lo esperado y cumpla con los requisitos de seguridad y privacidad.
 Proporciona documentación detallada y capacitación sobre el uso del plugin.
 
-![image (2)](https://github.com/Jacobo0312/hg-0-ai-assignment/assets/72984810/76de5ab3-dd8d-4f95-bcff-1d1b2bcb8c2c)
+### Diagrama de flujo
 ![image (1)](https://github.com/Jacobo0312/hg-0-ai-assignment/assets/72984810/7383ab1a-2abc-4b48-8fe3-cdf0d26f7d02)
+
+### Diagrama de secuencia
+![image (2)](https://github.com/Jacobo0312/hg-0-ai-assignment/assets/72984810/76de5ab3-dd8d-4f95-bcff-1d1b2bcb8c2c)
 
